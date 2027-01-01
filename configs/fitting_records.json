@@ -1,0 +1,556 @@
+{
+  "size": {
+    "strength": 0.25,
+    "global_strength": 0.75,
+    "global_log_factors": [
+      -0.007129721805052082,
+      0.0009003494170533777
+    ],
+    "grid": [
+      {
+        "strength": 0.0,
+        "calibrated": 0.6605450157150652,
+        "global_control": 0.6605450157150652
+      },
+      {
+        "strength": 0.25,
+        "calibrated": 0.66161044908262,
+        "global_control": 0.6605364093105346
+      },
+      {
+        "strength": 0.5,
+        "calibrated": 0.6599814422500702,
+        "global_control": 0.6605318984776727
+      },
+      {
+        "strength": 0.75,
+        "calibrated": 0.6561049311868955,
+        "global_control": 0.6606141668176551
+      },
+      {
+        "strength": 1.0,
+        "calibrated": 0.6504270370381192,
+        "global_control": 0.6603999329846212
+      }
+    ],
+    "sequence_names": [
+      "automobile",
+      "automobile10",
+      "automobile11",
+      "automobile12",
+      "automobile14",
+      "automobile2",
+      "automobile3",
+      "automobile4",
+      "automobile5",
+      "automobile6",
+      "automobile9",
+      "basketball",
+      "board",
+      "bus",
+      "bus2",
+      "car1",
+      "car10",
+      "car3",
+      "car4",
+      "car7",
+      "car8",
+      "car9",
+      "kangaroo",
+      "pedestrian3",
+      "pedestrian4",
+      "rider1",
+      "rider2",
+      "rider3",
+      "rider4",
+      "toy"
+    ],
+    "fit_probe_sha256": {
+      "automobile": "666397b7fcd23c74bde4ca86ef0c5d565e3ae83b2cb072885a4e429840de6d5e",
+      "automobile10": "f6a8b97cb902e09ff5387e3c57d24cc07a78acec9dcd767499fb3e06b933e460",
+      "automobile11": "f476d62cbf73f9f30be02f555f880040729a9087f8aac2fd49dcbb80d7309294",
+      "automobile12": "268c293ae9afc31b1fc8e1eaf72be2aebcab93c4a61e36071fe6982c2f46a97e",
+      "automobile14": "17f9f2142e78265e96aa180aef950fb280955a6ed751b6710ee0fd9dff99f7ea",
+      "automobile2": "87ec9f015ddb01a06cc4621ba2bf9e113625fcc5b35bb7e8a09ac9b16bc7a140",
+      "automobile3": "af746416369ff03d64f26971e45c130b56d517bb8c6af39c6430f5c09c95b351",
+      "automobile4": "28e49981baf7ab03fcf2beb897eb4f0febd15b1881c2aefe4632d19d42774558",
+      "automobile5": "4658b2f5b57315b85fa3cbff07acee1b02fcbad778f94f07d5cdbb746b0cba2e",
+      "automobile6": "ef90396323cb13dd9c480ebcd9745a709eb921c0a69519b9dcb8ca11581b0db8",
+      "automobile9": "8b00eb6e89624fab789144d63b1679eb9ad3d682175466c596c541c2f911b486",
+      "basketball": "fe4843138b0a8b33cac82e35888409867e420b38cba6e34d43453c185ae18fab",
+      "board": "38d59c65f7104d9e2af9c1a3f593c07d5654f409cf850279a8fa9751157c7c0c",
+      "bus": "4311de11cab74afae5cc2896e6c53ef1d113fde7811bc818de2a37f0e60abb81",
+      "bus2": "46d29701cd746f3fb53461a172c295d781664c957099b0433be7235ddca5d218",
+      "car1": "ce57a83b6d25ec60bc90c2811c13db4c4fbeace749353e3b51ccce1a71196bcf",
+      "car10": "a8d5854b6c51b3105e414ec2feb56a57490ebffe347147821f46e3e476b68d7c",
+      "car3": "0ac79d981a1b8715974337f93c8be81181ae11a60f42134242972a9667105bac",
+      "car4": "f8f2ba96f77bcfbc07c6936194be2a325d90a542f17954dcad0864d633e57a96",
+      "car7": "b1bd2ce068a6ba42e51fd86c96a5f96ce6be824df8b9766af3620110bca8c05c",
+      "car8": "7a24c76dc5a43db6c379dc96f323035bd0227e50768181e41b0e63ec4ce36110",
+      "car9": "67a4ebfb5c1e77e0d98f4abc6e0edb5100818b6c41bdba6e89e8c0b3efe79839",
+      "kangaroo": "ffef5a422e299f877614b72081c4a5e3c20f020c2dded63ad3802979fce10382",
+      "pedestrian3": "bb78fea19f2ee4a1d86ca85ffa3af120f334fb750097a63447d3f47e5a58d2ed",
+      "pedestrian4": "f83f4b000a681b2ff58700fe077c1bd5417991b616adcb199ec2cfc153b9286e",
+      "rider1": "6940e666ec9c7a24fd8cadad3e48bbb9ced3d896b009c33aeddbe5863ca4272d",
+      "rider2": "d0916b345509652228ff82d303f0582a4f142d82570f76b21dae97c618faf6e4",
+      "rider3": "c25ce08381cf7cc8d4b2221aad4578524f084fe01fed8b984b6a6945bb8cff9c",
+      "rider4": "d50fd000f5a11fb5651a2202d30c5f6e0052c9157ecce91595080bbe0aafda05",
+      "toy": "7edcb0982d3832220daae1770195cfe2ad94da93bb0b02c5f14fb60118e0a6d0"
+    },
+    "factors": "componentwise median of log(first_gt_wh / first_probe_wh), clipped to +/-log(1.5)",
+    "global_estimator": "componentwise median of per-training-video median log(gt_wh / stock_wh), same cap",
+    "selection": "Equal-video mean fitting AUC; prefer smallest strength on ties."
+  },
+  "motion": {
+    "gains": {
+      "stock": 0.0,
+      "calibrated": 0.0,
+      "calibrated_gray_025": 0.25,
+      "calibrated_spectral_025": 0.25,
+      "motion_compensated_history": 0.25,
+      "one_step_consensus": 0.375,
+      "four_anchor_uniform_confidence": 0.25,
+      "four_anchor_zero_motion": 0.0,
+      "ema_center": 0.0
+    },
+    "curves": {
+      "motion_compensated_history": [
+        0.66161044908262,
+        0.662072371004001,
+        0.6621504964036633,
+        0.6621278259062001,
+        0.6617455785511096,
+        0.660877354301448,
+        0.6587458195946444
+      ],
+      "one_step_consensus": [
+        0.66161044908262,
+        0.6621780746416286,
+        0.662525061763979,
+        0.6625478709799492,
+        0.662111248892509,
+        0.6614172412420543,
+        0.6591450098043447
+      ],
+      "four_anchor_uniform_confidence": [
+        0.66161044908262,
+        0.6620508366168006,
+        0.662064223050346,
+        0.6618865795863926,
+        0.6613485924717686,
+        0.6599987670762075,
+        0.6574088449215834
+      ],
+      "four_anchor_zero_motion": [
+        0.66161044908262,
+        0.6610166199980619,
+        0.658270147831715,
+        0.6543752963759578,
+        0.649376841318266,
+        0.6369347714297103,
+        0.6228337024969535
+      ],
+      "ema_center": [
+        0.66161044908262,
+        0.661303559135997,
+        0.6594396030778863,
+        0.6549400883068192,
+        0.6473866052803282,
+        0.6081381715465323,
+        0.41798938889795423
+      ]
+    },
+    "training_names": [
+      "automobile",
+      "automobile10",
+      "automobile11",
+      "automobile12",
+      "automobile14",
+      "automobile2",
+      "automobile3",
+      "automobile4",
+      "automobile5",
+      "automobile6",
+      "automobile9",
+      "basketball",
+      "board",
+      "bus",
+      "bus2",
+      "car1",
+      "car10",
+      "car3",
+      "car4",
+      "car7",
+      "car8",
+      "car9",
+      "kangaroo",
+      "pedestrian3",
+      "pedestrian4",
+      "rider1",
+      "rider2",
+      "rider3",
+      "rider4",
+      "toy"
+    ],
+    "protocol_sha256": "8c021da09d8af65e76af8503e25bb820bee31030dda8dd026643a63797eb09a2"
+  },
+  "motion_protocol": {
+    "primary": "motion_compensated_history",
+    "base": "frozen first-frame width/height calibration, alpha=0.25, unchanged native search trajectory",
+    "evidence": "Causal real grayscale and selected-band LK displacements, reliability masks, inlier and corner counts generated on the transformed previous native box; no use of local future frames or test labels.",
+    "displacement": "When both LK modes are reliable, average their displacements weighted by inlier counts and multiply step confidence by symmetric agreement 1/(1+u^2), where u is disagreement in units of max(1px,0.05*previous_side) per axis. Reject a transition if both modes unreliable. A single reliable mode has half confidence. Mode reliability weight is inliers/initial_points, saturated at one.",
+    "history": "Carry up to 4 past native centers into the current coordinate system using a sum of pair displacements. Use their average with recency weights 1, 0.75, 0.75^2, 0.75^3 multiplied by the product of transition confidences. Penalize a directionally inconsistent motion over a multi-step path by 1/(1+u^2), with u the norm of the newest vs older mean velocity discrepancy in units max(1px,0.10*side). Bound each final-axis discrepancy at 0.25 of previous native side, all labels excluded. Shrink if total evidence weight <1. Only the current reported calibrated box center is shifted.",
+    "maximum_lags": 4,
+    "retention": 0.75,
+    "agreement_fraction": 0.05,
+    "velocity_fraction": 0.1,
+    "max_shift_fraction": 0.25,
+    "strengths": [
+      0.0,
+      0.125,
+      0.25,
+      0.375,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "selection": "maximize video-balanced AUC on the fixed HOT2020 fitting 30; first maximizer. Each baseline independently optimized except published fixed strengths. No adjustment on the development or test results.",
+    "controls": [
+      "calibrated",
+      "calibrated_gray_025",
+      "calibrated_spectral_025",
+      "four_anchor_zero_motion",
+      "one_step_consensus",
+      "four_anchor_uniform_confidence",
+      "ema_center"
+    ],
+    "primary_comparators": [
+      "calibrated",
+      "calibrated_spectral_025",
+      "calibrated_gray_025",
+      "one_step_consensus",
+      "four_anchor_uniform_confidence",
+      "four_anchor_zero_motion",
+      "ema_center"
+    ],
+    "metrics": [
+      "video-mean AUC",
+      "video-mean SR@0.75",
+      "20k paired whole-video bootstrap CI, seed 20261213",
+      "wins/losses/ties"
+    ],
+    "splits": [
+      "fit",
+      "validation",
+      "test"
+    ]
+  },
+  "boundary": {
+    "strength": {
+      "spectral": 0.125,
+      "gray": 0.125,
+      "magnitude": 0
+    },
+    "grid": [
+      0,
+      0.0625,
+      0.125,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "auc": {
+      "spectral": [
+        0.6621504964036633,
+        0.6621577789233567,
+        0.6621795425467094,
+        0.6621612311566528,
+        0.6615428168070906,
+        0.6605621720776773,
+        0.659016415782116
+      ],
+      "gray": [
+        0.6621504964036633,
+        0.66214941979453,
+        0.6621959255412084,
+        0.6621457860760526,
+        0.6619180090353999,
+        0.6612402302555496,
+        0.6601281518135736
+      ],
+      "magnitude": [
+        0.6621504964036633,
+        0.6620297423724957,
+        0.6618727593932036,
+        0.6617091742300965,
+        0.6605393855377647,
+        0.6587970023822904,
+        0.6565997169867174
+      ]
+    },
+    "fit_sequences": [
+      "automobile",
+      "automobile10",
+      "automobile11",
+      "automobile12",
+      "automobile14",
+      "automobile2",
+      "automobile3",
+      "automobile4",
+      "automobile5",
+      "automobile6",
+      "automobile9",
+      "basketball",
+      "board",
+      "bus",
+      "bus2",
+      "car1",
+      "car10",
+      "car3",
+      "car4",
+      "car7",
+      "car8",
+      "car9",
+      "kangaroo",
+      "pedestrian3",
+      "pedestrian4",
+      "rider1",
+      "rider2",
+      "rider3",
+      "rider4",
+      "toy"
+    ],
+    "protocol_sha256": "ab6985a6fff94570d4b8639bd80deeeff742247d7a74e47be4cd0f60e07922f5"
+  },
+  "center": {
+    "strength": {
+      "agreement": 0.5,
+      "median": 0.5,
+      "global": 0.75
+    },
+    "grid": [
+      0,
+      0.0625,
+      0.125,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "curves": {
+      "agreement": [
+        0.6621795425467094,
+        0.6628416292773449,
+        0.6634108150530972,
+        0.6643760448932639,
+        0.665405559233983,
+        0.6647562320000251,
+        0.6624504615428265
+      ],
+      "median": [
+        0.6621795425467094,
+        0.6631269373059955,
+        0.6638236714636037,
+        0.6650095169605539,
+        0.6655971982357188,
+        0.6629035210452527,
+        0.658426118521111
+      ],
+      "global": [
+        0.6621795425467094,
+        0.6634557535802388,
+        0.6647140645032448,
+        0.6668239679932851,
+        0.6696970575249435,
+        0.6711297559762467,
+        0.6710020388690907
+      ]
+    },
+    "global_bias": [
+      0.0383969942392397,
+      -0.006511986169104442
+    ],
+    "sequences": [
+      "automobile",
+      "automobile10",
+      "automobile11",
+      "automobile12",
+      "automobile14",
+      "automobile2",
+      "automobile3",
+      "automobile4",
+      "automobile5",
+      "automobile6",
+      "automobile9",
+      "basketball",
+      "board",
+      "bus",
+      "bus2",
+      "car1",
+      "car10",
+      "car3",
+      "car4",
+      "car7",
+      "car8",
+      "car9",
+      "kangaroo",
+      "pedestrian3",
+      "pedestrian4",
+      "rider1",
+      "rider2",
+      "rider3",
+      "rider4",
+      "toy"
+    ],
+    "protocol_sha256": "664100633144ca2da3a4bbc390a5ee568aa3df0005d0e8571bc984d50cfa2864"
+  },
+  "parts": {
+    "grid": [
+      0,
+      0.125,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "strength": {
+      "spectral": 0.125,
+      "gray": 0.125
+    },
+    "fit_auc": {
+      "spectral": [
+        0.6621795425467094,
+        0.6623023786997861,
+        0.66220828358907,
+        0.661608863110492,
+        0.6606836118034324,
+        0.6592905514779102
+      ],
+      "gray": [
+        0.6621795425467094,
+        0.6622106532422596,
+        0.6620918770325936,
+        0.6612981346058112,
+        0.6599139113215533,
+        0.6582406879495416
+      ]
+    },
+    "fit_sequences": [
+      "automobile",
+      "automobile10",
+      "automobile11",
+      "automobile12",
+      "automobile14",
+      "automobile2",
+      "automobile3",
+      "automobile4",
+      "automobile5",
+      "automobile6",
+      "automobile9",
+      "basketball",
+      "board",
+      "bus",
+      "bus2",
+      "car1",
+      "car10",
+      "car3",
+      "car4",
+      "car7",
+      "car8",
+      "car9",
+      "kangaroo",
+      "pedestrian3",
+      "pedestrian4",
+      "rider1",
+      "rider2",
+      "rider3",
+      "rider4",
+      "toy"
+    ],
+    "sha256": {
+      "parts.py": "0675fac9d1abac6563d21a8fbe76e8519d0579119f11349d1348339f1b34e9fe",
+      "protocol.json": "3a19a0dddf74fc4f7be0eed240d2a11ee809ca51561bb448ba4b7013b936e45b",
+      "evaluate_parts.py": "c21f772e05a4e4c26829473ed69ddcc7af8d3398a054cca38208edc84dc19083"
+    }
+  },
+  "aspect": {
+    "strength": {
+      "anchored": 0.0,
+      "first_only": 0.0,
+      "recent_only": 0.125
+    },
+    "curves": {
+      "anchored": [
+        0.6621795425467094,
+        0.6620930860135242,
+        0.6617867301390834,
+        0.6607815979993464,
+        0.6565981773650024,
+        0.650548153512845,
+        0.6431942215442279
+      ],
+      "first_only": [
+        0.6621795425467094,
+        0.6619816582007247,
+        0.661278569145271,
+        0.6589144944789148,
+        0.6502241956264214,
+        0.6381888558066624,
+        0.6251526886554625
+      ],
+      "recent_only": [
+        0.6621795425467094,
+        0.6622879164469055,
+        0.6623646790302714,
+        0.6622342167868912,
+        0.6613950269877236,
+        0.6598995723926255,
+        0.6579382379917608
+      ]
+    },
+    "grid": [
+      0.0,
+      0.0625,
+      0.125,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "names": [
+      "automobile",
+      "automobile10",
+      "automobile11",
+      "automobile12",
+      "automobile14",
+      "automobile2",
+      "automobile3",
+      "automobile4",
+      "automobile5",
+      "automobile6",
+      "automobile9",
+      "basketball",
+      "board",
+      "bus",
+      "bus2",
+      "car1",
+      "car10",
+      "car3",
+      "car4",
+      "car7",
+      "car8",
+      "car9",
+      "kangaroo",
+      "pedestrian3",
+      "pedestrian4",
+      "rider1",
+      "rider2",
+      "rider3",
+      "rider4",
+      "toy"
+    ],
+    "protocol_sha256": "307fc7eccce3718f15c123f3d209631b4df09eeb0787a8b115b86eb43f663f85",
+    "module_sha256": "d1f543ef58cfec25b8b50c49d82a96111aa036a77821db24f6019fe2eea14a7a"
+  }
+}

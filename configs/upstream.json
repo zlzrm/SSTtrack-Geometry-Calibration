@@ -1,0 +1,10 @@
+{
+  "source_commit": "3e001ba405cc1f32c4f08f013d69452a16f0d792",
+  "checkpoint": "ssttrack_ep0022.pth.tar",
+  "checkpoint_sha256": "4c308ec30417bf7d7920ff59c3a4d4dcd68e1ca42873de7ee93a13db991998d7",
+  "config_sha256": "796351181d57765e5d010ff9e2cc0441f4235b0cc6cbc432d72c5e1a1d591708",
+  "test_epoch": 22,
+  "torch_version": "2.1.0+cu118",
+  "cuda_version": "11.8",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

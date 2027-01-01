@@ -1,0 +1,83 @@
+{
+  "archive_comparisons": {
+    "videos": 75,
+    "scored_frames": 29338,
+    "maximum_coordinate_errors_px": {
+      "size": 0.0,
+      "size_motion": 0.0,
+      "boundary_input": 0.0,
+      "three": 0.0,
+      "parts_input": 0.0,
+      "gray_boundary": 0.0,
+      "motion_gray_one": 0.0,
+      "parts_gray": 0.0,
+      "motion_spectral_one": 0.0,
+      "parts_spectral": 0.0,
+      "aspect_anchored": 0.0,
+      "aspect_first_only": 0.0,
+      "aspect_recent_only": 0.0,
+      "rerun_stock": 0.0,
+      "rerun_size": 0.0,
+      "rerun_size_motion": 0.0,
+      "rerun_three": 0.0,
+      "rerun_full": 0.0,
+      "rerun_size_isotropic": 0.0,
+      "rerun_center_only": 0.0,
+      "rerun_geometry": 0.0,
+      "rerun_geometry_motion": 0.0,
+      "rerun_center_single": 0.0,
+      "rerun_center_agreement": 0.0,
+      "rerun_center_global": 0.0,
+      "rerun_gray_boundary": 0.0,
+      "rerun_magnitude_boundary": 0.0,
+      "rerun_boundary_shared_spectral": 0.0,
+      "rerun_boundary_shared_gray": 0.0,
+      "rerun_motion_only": 0.0,
+      "rerun_motion_one_step": 0.0,
+      "rerun_motion_gray": 0.0,
+      "rerun_motion_gray_one": 0.0,
+      "rerun_parts_gray": 0.0,
+      "rerun_motion_spectral": 0.0,
+      "rerun_motion_spectral_one": 0.0,
+      "rerun_parts_spectral": 0.0,
+      "rerun_aspect_anchored": 0.0,
+      "rerun_aspect_first_only": 0.0,
+      "rerun_aspect_recent_only": 0.0,
+      "rerun_first_frame_probes": 0.0
+    }
+  },
+  "package_cli_checks": [
+    {
+      "phase": "validation",
+      "sequence": "car5",
+      "post_initialization_frames": 64,
+      "baseline_source": "cached original boxes",
+      "max_error_px": 0.0,
+      "variants": 27
+    },
+    {
+      "phase": "validation",
+      "sequence": "pedestrian2",
+      "post_initialization_frames": 64,
+      "baseline_source": "cached original boxes",
+      "max_error_px": 0.0,
+      "variants": 27
+    },
+    {
+      "phase": "test",
+      "sequence": "car",
+      "post_initialization_frames": 100,
+      "baseline_source": "native GPU",
+      "max_error_px": 0.0,
+      "variants": 27
+    }
+  ],
+  "fit": {
+    "sequences": 30,
+    "frozen_strengths_matched": true
+  },
+  "limitations": [
+    "Archive verification uses original probe, motion and boundary measurements.",
+    "Fresh image-space checks covered the complete HOT2020 car sequence and the first 64 predicted frames of each of two development sequences."
+  ]
+}

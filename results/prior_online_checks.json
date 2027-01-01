@@ -1,0 +1,133 @@
+{
+  "center": {
+    "baseline": {
+      "source_commit": "3e001ba405cc1f32c4f08f013d69452a16f0d792",
+      "config_sha256": "796351181d57765e5d010ff9e2cc0441f4235b0cc6cbc432d72c5e1a1d591708",
+      "checkpoint_sha256": "4c308ec30417bf7d7920ff59c3a4d4dcd68e1ca42873de7ee93a13db991998d7"
+    },
+    "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "checks": [
+      {
+        "phase": "validation",
+        "sequence": "car5",
+        "frames": 64,
+        "maximum_absolute_error_px": {
+          "agreement": 0.0,
+          "median": 0.0,
+          "three_module": 0.0
+        },
+        "frames_shifted": {
+          "median": 64,
+          "agreement": 64
+        }
+      },
+      {
+        "phase": "validation",
+        "sequence": "pedestrian2",
+        "frames": 64,
+        "maximum_absolute_error_px": {
+          "agreement": 0.0,
+          "median": 0.0,
+          "three_module": 0.0
+        },
+        "frames_shifted": {
+          "median": 64,
+          "agreement": 64
+        }
+      },
+      {
+        "phase": "test",
+        "sequence": "car",
+        "frames": 100,
+        "maximum_absolute_error_px": {
+          "agreement": 0.0,
+          "median": 0.0,
+          "three_module": 0.0
+        },
+        "frames_shifted": {
+          "median": 100,
+          "agreement": 100
+        },
+        "selection": "Shortest complete test sequence by number of post-initialization images"
+      }
+    ]
+  },
+  "motion": {
+    "baseline": {
+      "source_commit": "3e001ba405cc1f32c4f08f013d69452a16f0d792",
+      "config_sha256": "796351181d57765e5d010ff9e2cc0441f4235b0cc6cbc432d72c5e1a1d591708",
+      "checkpoint_sha256": "4c308ec30417bf7d7920ff59c3a4d4dcd68e1ca42873de7ee93a13db991998d7"
+    },
+    "checks": [
+      {
+        "name": "automobile13",
+        "frames": 48,
+        "maximum_error": 0.0
+      },
+      {
+        "name": "pedestrian",
+        "frames": 48,
+        "maximum_error": 0.0
+      }
+    ]
+  },
+  "boundary": {
+    "baseline": {
+      "source_commit": "3e001ba405cc1f32c4f08f013d69452a16f0d792",
+      "config_sha256": "796351181d57765e5d010ff9e2cc0441f4235b0cc6cbc432d72c5e1a1d591708",
+      "checkpoint_sha256": "4c308ec30417bf7d7920ff59c3a4d4dcd68e1ca42873de7ee93a13db991998d7"
+    },
+    "checks": [
+      {
+        "name": "car5",
+        "frames": 48,
+        "changed": 45,
+        "maximum_error_px": 0.0,
+        "boundary_median_ms_excluding_native_and_decode": 1.9680500008689705
+      },
+      {
+        "name": "pedestrian2",
+        "frames": 48,
+        "changed": 36,
+        "maximum_error_px": 0.0,
+        "boundary_median_ms_excluding_native_and_decode": 1.5921499998512445
+      }
+    ]
+  },
+  "parts": [
+    {
+      "sequence": "car5",
+      "frames": 48,
+      "changed": 9,
+      "max_error_px": 0.0
+    },
+    {
+      "sequence": "pedestrian2",
+      "frames": 48,
+      "changed": 3,
+      "max_error_px": 0.0
+    }
+  ],
+  "aspect": {
+    "mode": "recent_only",
+    "source": {
+      "source_commit": "3e001ba405cc1f32c4f08f013d69452a16f0d792",
+      "config_sha256": "796351181d57765e5d010ff9e2cc0441f4235b0cc6cbc432d72c5e1a1d591708",
+      "checkpoint_sha256": "4c308ec30417bf7d7920ff59c3a4d4dcd68e1ca42873de7ee93a13db991998d7"
+    },
+    "checks": [
+      {
+        "name": "car5",
+        "predicted_frames": 48,
+        "changed": 48,
+        "max_coordinate_error": 0.0
+      },
+      {
+        "name": "pedestrian2",
+        "predicted_frames": 48,
+        "changed": 48,
+        "max_coordinate_error": 0.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "fit": [
+    {
+      "sequence": "automobile",
+      "first_frame_id": 1,
+      "total_frames": 401,
+      "scored_frames": 400
+    },
+    {
+      "sequence": "automobile10",
+      "first_frame_id": 1,
+      "total_frames": 459,
+      "scored_frames": 458
+    },
+    {
+      "sequence": "automobile11",
+      "first_frame_id": 1,
+      "total_frames": 204,
+      "scored_frames": 203
+    },
+    {
+      "sequence": "automobile12",
+      "first_frame_id": 1,
+      "total_frames": 236,
+      "scored_frames": 235
+    },
+    {
+      "sequence": "automobile14",
+      "first_frame_id": 1,
+      "total_frames": 237,
+      "scored_frames": 236
+    },
+    {
+      "sequence": "automobile2",
+      "first_frame_id": 1,
+      "total_frames": 532,
+      "scored_frames": 531
+    },
+    {
+      "sequence": "automobile3",
+      "first_frame_id": 1,
+      "total_frames": 289,
+      "scored_frames": 288
+    },
+    {
+      "sequence": "automobile4",
+      "first_frame_id": 1,
+      "total_frames": 201,
+      "scored_frames": 200
+    },
+    {
+      "sequence": "automobile5",
+      "first_frame_id": 1,
+      "total_frames": 371,
+      "scored_frames": 370
+    },
+    {
+      "sequence": "automobile6",
+      "first_frame_id": 1,
+      "total_frames": 222,
+      "scored_frames": 221
+    },
+    {
+      "sequence": "automobile9",
+      "first_frame_id": 1,
+      "total_frames": 208,
+      "scored_frames": 207
+    },
+    {
+      "sequence": "basketball",
+      "first_frame_id": 1,
+      "total_frames": 778,
+      "scored_frames": 777
+    },
+    {
+      "sequence": "board",
+      "first_frame_id": 1,
+      "total_frames": 461,
+      "scored_frames": 460
+    },
+    {
+      "sequence": "bus",
+      "first_frame_id": 1,
+      "total_frames": 53,
+      "scored_frames": 52
+    },
+    {
+      "sequence": "bus2",
+      "first_frame_id": 1,
+      "total_frames": 172,
+      "scored_frames": 171
+    },
+    {
+      "sequence": "car1",
+      "first_frame_id": 1,
+      "total_frames": 206,
+      "scored_frames": 205
+    },
+    {
+      "sequence": "car10",
+      "first_frame_id": 1,
+      "total_frames": 302,
+      "scored_frames": 301
+    },
+    {
+      "sequence": "car3",
+      "first_frame_id": 1,
+      "total_frames": 151,
+      "scored_frames": 150
+    },
+    {
+      "sequence": "car4",
+      "first_frame_id": 1,
+      "total_frames": 234,
+      "scored_frames": 233
+    },
+    {
+      "sequence": "car7",
+      "first_frame_id": 1,
+      "total_frames": 355,
+      "scored_frames": 354
+    },
+    {
+      "sequence": "car8",
+      "first_frame_id": 1,
+      "total_frames": 364,
+      "scored_frames": 363
+    },
+    {
+      "sequence": "car9",
+      "first_frame_id": 1,
+      "total_frames": 308,
+      "scored_frames": 307
+    },
+    {
+      "sequence": "kangaroo",
+      "first_frame_id": 1,
+      "total_frames": 441,
+      "scored_frames": 440
+    },
+    {
+      "sequence": "pedestrian3",
+      "first_frame_id": 1,
+      "total_frames": 334,
+      "scored_frames": 333
+    },
+    {
+      "sequence": "pedestrian4",
+      "first_frame_id": 1,
+      "total_frames": 342,
+      "scored_frames": 341
+    },
+    {
+      "sequence": "rider1",
+      "first_frame_id": 1,
+      "total_frames": 204,
+      "scored_frames": 203
+    },
+    {
+      "sequence": "rider2",
+      "first_frame_id": 1,
+      "total_frames": 211,
+      "scored_frames": 210
+    },
+    {
+      "sequence": "rider3",
+      "first_frame_id": 1,
+      "total_frames": 407,
+      "scored_frames": 406
+    },
+    {
+      "sequence": "rider4",
+      "first_frame_id": 1,
+      "total_frames": 378,
+      "scored_frames": 377
+    },
+    {
+      "sequence": "toy",
+      "first_frame_id": 1,
+      "total_frames": 501,
+      "scored_frames": 500
+    }
+  ],
+  "validation": [
+    {
+      "sequence": "automobile13",
+      "first_frame_id": 1,
+      "total_frames": 275,
+      "scored_frames": 274
+    },
+    {
+      "sequence": "automobile7",
+      "first_frame_id": 1,
+      "total_frames": 247,
+      "scored_frames": 246
+    },
+    {
+      "sequence": "automobile8",
+      "first_frame_id": 1,
+      "total_frames": 258,
+      "scored_frames": 257
+    },
+    {
+      "sequence": "car2",
+      "first_frame_id": 1,
+      "total_frames": 270,
+      "scored_frames": 269
+    },
+    {
+      "sequence": "car5",
+      "first_frame_id": 1,
+      "total_frames": 301,
+      "scored_frames": 300
+    },
+    {
+      "sequence": "car6",
+      "first_frame_id": 1,
+      "total_frames": 385,
+      "scored_frames": 384
+    },
+    {
+      "sequence": "pedestrian",
+      "first_frame_id": 1,
+      "total_frames": 271,
+      "scored_frames": 270
+    },
+    {
+      "sequence": "pedestrian2",
+      "first_frame_id": 1,
+      "total_frames": 581,
+      "scored_frames": 580
+    },
+    {
+      "sequence": "taxi",
+      "first_frame_id": 1,
+      "total_frames": 288,
+      "scored_frames": 287
+    },
+    {
+      "sequence": "toy2",
+      "first_frame_id": 1,
+      "total_frames": 401,
+      "scored_frames": 400
+    }
+  ],
+  "test": [
+    {
+      "sequence": "ball",
+      "first_frame_id": 1,
+      "total_frames": 625,
+      "scored_frames": 624
+    },
+    {
+      "sequence": "basketball",
+      "first_frame_id": 1,
+      "total_frames": 186,
+      "scored_frames": 185
+    },
+    {
+      "sequence": "board",
+      "first_frame_id": 1,
+      "total_frames": 471,
+      "scored_frames": 470
+    },
+    {
+      "sequence": "book",
+      "first_frame_id": 1,
+      "total_frames": 601,
+      "scored_frames": 600
+    },
+    {
+      "sequence": "bus",
+      "first_frame_id": 1,
+      "total_frames": 131,
+      "scored_frames": 130
+    },
+    {
+      "sequence": "bus2",
+      "first_frame_id": 1,
+      "total_frames": 326,
+      "scored_frames": 325
+    },
+    {
+      "sequence": "campus",
+      "first_frame_id": 1,
+      "total_frames": 976,
+      "scored_frames": 975
+    },
+    {
+      "sequence": "car",
+      "first_frame_id": 1,
+      "total_frames": 101,
+      "scored_frames": 100
+    },
+    {
+      "sequence": "car2",
+      "first_frame_id": 1,
+      "total_frames": 131,
+      "scored_frames": 130
+    },
+    {
+      "sequence": "car3",
+      "first_frame_id": 1,
+      "total_frames": 331,
+      "scored_frames": 330
+    },
+    {
+      "sequence": "card",
+      "first_frame_id": 1,
+      "total_frames": 930,
+      "scored_frames": 929
+    },
+    {
+      "sequence": "coin",
+      "first_frame_id": 1,
+      "total_frames": 149,
+      "scored_frames": 148
+    },
+    {
+      "sequence": "coke",
+      "first_frame_id": 1,
+      "total_frames": 731,
+      "scored_frames": 730
+    },
+    {
+      "sequence": "drive",
+      "first_frame_id": 1,
+      "total_frames": 725,
+      "scored_frames": 724
+    },
+    {
+      "sequence": "excavator",
+      "first_frame_id": 1,
+      "total_frames": 501,
+      "scored_frames": 500
+    },
+    {
+      "sequence": "face",
+      "first_frame_id": 1,
+      "total_frames": 279,
+      "scored_frames": 278
+    },
+    {
+      "sequence": "face2",
+      "first_frame_id": 1,
+      "total_frames": 1111,
+      "scored_frames": 1110
+    },
+    {
+      "sequence": "forest",
+      "first_frame_id": 1,
+      "total_frames": 530,
+      "scored_frames": 529
+    },
+    {
+      "sequence": "forest2",
+      "first_frame_id": 1,
+      "total_frames": 363,
+      "scored_frames": 362
+    },
+    {
+      "sequence": "fruit",
+      "first_frame_id": 1,
+      "total_frames": 552,
+      "scored_frames": 551
+    },
+    {
+      "sequence": "hand",
+      "first_frame_id": 1,
+      "total_frames": 184,
+      "scored_frames": 183
+    },
+    {
+      "sequence": "kangaroo",
+      "first_frame_id": 1,
+      "total_frames": 117,
+      "scored_frames": 116
+    },
+    {
+      "sequence": "paper",
+      "first_frame_id": 1,
+      "total_frames": 278,
+      "scored_frames": 277
+    },
+    {
+      "sequence": "pedestrain",
+      "first_frame_id": 1,
+      "total_frames": 306,
+      "scored_frames": 305
+    },
+    {
+      "sequence": "pedestrian2",
+      "first_frame_id": 1,
+      "total_frames": 363,
+      "scored_frames": 362
+    },
+    {
+      "sequence": "player",
+      "first_frame_id": 1,
+      "total_frames": 901,
+      "scored_frames": 900
+    },
+    {
+      "sequence": "playground",
+      "first_frame_id": 1,
+      "total_frames": 800,
+      "scored_frames": 799
+    },
+    {
+      "sequence": "rider1",
+      "first_frame_id": 1,
+      "total_frames": 336,
+      "scored_frames": 335
+    },
+    {
+      "sequence": "rider2",
+      "first_frame_id": 1,
+      "total_frames": 210,
+      "scored_frames": 209
+    },
+    {
+      "sequence": "rubik",
+      "first_frame_id": 1,
+      "total_frames": 526,
+      "scored_frames": 525
+    },
+    {
+      "sequence": "student",
+      "first_frame_id": 1,
+      "total_frames": 396,
+      "scored_frames": 395
+    },
+    {
+      "sequence": "toy1",
+      "first_frame_id": 1,
+      "total_frames": 376,
+      "scored_frames": 375
+    },
+    {
+      "sequence": "toy2",
+      "first_frame_id": 1,
+      "total_frames": 601,
+      "scored_frames": 600
+    },
+    {
+      "sequence": "trucker",
+      "first_frame_id": 1,
+      "total_frames": 221,
+      "scored_frames": 220
+    },
+    {
+      "sequence": "worker",
+      "first_frame_id": 1,
+      "total_frames": 1209,
+      "scored_frames": 1208
+    }
+  ]
+}
